@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **Este repositório foi arquivado.** O jogo agora mora no
+> **[slop-games](https://github.com/victorlcampos/slop-games)**, junto com os outros
+> jogos de navegador — é lá que o desenvolvimento continua.
+>
+> ▶️ **[Jogar](https://victorlcampos.github.io/slop-games/worlddrive/)** ·
+> 📂 **[Código](https://github.com/victorlcampos/slop-games/tree/main/jogos/worlddrive)**
+
 # WorldDrive 🌍🏎️
 
 ### ▶️ [Jogar agora](https://victorlcampos.github.io/worlddrive/)
